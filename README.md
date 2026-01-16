@@ -255,15 +255,15 @@ ESP32 says: SAFE
      └──┬────┬────┘
         │    │
     ┌───▼─┐ ┌▼────────────┐
-    │ USB │ │ Wi-Fi        │
-    │ Ser │ │ (Blynk)      │
+    │ USB │ │ Wi-Fi       │
+    │Ser.   │ │ (Blynk)     │
     └───┬─┘ └┬────────────┘
         │    │
-┌───────▼────┐ ┌───────────▼───────────┐
-│ Python     │ │ Blynk Dashboard        │
-│ Script     │ │ (Mobile App)           │
-│ Webcam     │ │                         │
-└────────────┘ └────────────────────────┘
+    ┌───▼────▼──────────┐
+    │  Python Script    │
+    │  Blynk Dashboard  │
+    │  Webcam Capture   │
+    └───────────────────┘
 ```
 
 ---
